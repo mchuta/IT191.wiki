@@ -30,8 +30,12 @@ Working for Amazon would be an incredible opportunity to be on the cutting edge 
   * I will take online prep courses that are geared toward specific AWS certifications. These skills and qualifications are highly sought-after, and though the certifications are not listed as a requirement, it should be helpful in setting me apart from the competition.
 
 ## Jobs wanted 5 - 8 years after graduating
+Job listings in this category require a depth of experience in a skill that I will not be able to achieve before I graduate. 
 ### [Senior UI Developer- AngularJs][Job4]
+This job would be a good fit because my family and I love the Tampa area. In order to qualify as a senior developer, I will need more experience with working with the skills I'm learning at ISU.
 #### Skills requiring improvement
+* AngularJS
+ * I don't have experience yet with this framework, but I have worked with other JavaScript frameworks. This one should be fairly easy to learn, and with some practice, become proficient at.
 ### [Systems Designer II][Job5]
 #### Skills requiring improvement
 ### [Senior UI Engineer][Job6]
