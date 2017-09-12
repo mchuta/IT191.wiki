@@ -1,18 +1,43 @@
-# Assignment 1
-### Gaining Qualificiations
-When I have obtained my Bachelor's Degree at ISU, I will already have over 18 years of experience in IT that will help me gain employment that is above entry level. I plan to use that experience and my degree to find jobs that value experience *and* education, for which I have previously been unqualified.
+## Introduction
+When I have obtained my Bachelor's Degree at ISU, I will already have over 18 years of experience in IT. This experience will be very useful in helping me find a job that is above entry level. I plan to use that prior experience and my new degree to find a job that values experience *and* requires a bachelor's degree.
 
-My family and I are planning to move to Florida, Hawaii, or the west coast of the US after graduation, and I have focused on finding jobs in those locations. Most of the job listings I have found require or prefer skills that I do not currently have. To compensate for this lack, I intend to familiarize myself with these commonly sought-after skills during the remainder of my time at ISU.
+My family and I are planning to move to Florida, Hawaii, or the west coast of the US after graduation. Because of that, I have focused my search on jobs in those locations. Most of the job listings I have found require or prefer skills that I do not currently have. To compensate for this lack, I intend to familiarize myself with these commonly sought-after skills during the remainder of my time at ISU.
 
-I am most qualified to be a [Software Developer - .NET, C#.NET, ASP.NET, HTML/CSS/Javascript][Job3] at CyberCoders in Honolulu. I already have extensive experience in all but one of the technologies listed in the requirements, and I have . The 
-
-I plan to take online courses to prepare for certifications in Amazon Web Services (AWS) technologies. These skills and qualifications are highly sought-after, and demonstrate that I am able to quickly and proficiently adopt new technologies. In addition to these certifications, and the knowledge that I already have, I will study and learn enough about the following technologies to speak intelligently and demonstrate familiarity in an interview:
-* Python
+## Jobs wanted immediately after graduating
+### [Software Developer - .NET, C#.NET, ASP.NET, HTML/CSS/Javascript][Job3]
+As of today, I am most qualified to be a  at CyberCoders in Honolulu. I already have extensive experience in all but one of the technologies listed in the requirements. 
+#### Skills requiring improvement
 * SQL Server Reporting Services (SSRS)
-* Unix/Linux Operating Systems
-* XSLTs
-* XSD
+  * Download a free, licensed edition of SQL and SSRS from Microsoft using my ILSTU account
+### [Software Engineer][Job1]
+I find this job, working at the William M. Keck observatory on Mauna Kea on the Big Island in Hawaii, to be particularly exciting. There are quite a few more skills that I need to develop, but the work and its impact would be extremely worthwhile.
+#### Skills requiring improvement
+* Experimental Physics and Industrial Control Systems (EPICS)
+  * Join EPICS developer mailing lists
+  * Watch official EPICS training videos on YouTube
+  * Read EPICS documentation
+  * Download EPICS software and complete sample/demo projects
+* Python
+  * Take online training classes for Python from sites like Code Academy
+  * Find opportunities to use Python for writing solutions at my current employer
 
+### [Web Development Engineer II][Job2]
+Working for Amazon would be an incredible opportunity to be on the cutting edge of automation. To help me get in the door, I would need to focus on mastering a few additional skills.
+#### Skills requiring improvement
+* Extensible Stylesheet Language Transformations (XSLT) and XML Schema Definition (XSD)
+  * I am already familiar with creating, modifying, and reading XML documents. These additional aspects of the XML language are unfamiliar to me, but some moderate studying and a few quick tutorials should be enough to give me the knowledge I need.
+* Amazon Web Services (AWS)
+  * I will take online prep courses that are geared toward specific AWS certifications. These skills and qualifications are highly sought-after, and though the certifications are not listed as a requirement, it should be helpful in setting me apart from the competition.
+
+## Jobs wanted immediately after graduating
+### [Senior UI Developer- AngularJs][Job4]
+#### Skills requiring improvement
+### [Systems Designer II][Job5]
+#### Skills requiring improvement
+### [Senior UI Engineer][Job6]
+#### Skills requiring improvement
+### [Senior UI Developer][Job7]
+#### Skills requiring improvement
 * * *
 ### Appendix
 #### Job Listings
@@ -30,6 +55,6 @@ I plan to take online courses to prepare for certifications in Amazon Web Servic
 [Job2]: https://us-amazon.icims.com/jobs/509388/web-development-engineer-ii/job?mode=job&iis=Job+Posting
 [Job3]: https://www.cybercoders.com/jobs/details/370617/
 [Job4]: https://www.linkedin.com/jobs/view/436035870/
-[Job5]: https://www.linkedin.com/jobs/view/390598174/
-[Job6]: https://www.linkedin.com/jobs/view/380987836/
+[Job5]: https://johnsoncontrols.taleo.net/careersection/10000/jobdetail.ftl?job=WD30037591227&lang=en
+[Job6]: https://autodesk.taleo.net/careersection/adsk_gen/jobdetail.ftl?job=267728&src=JB-10065
 [Job7]: https://www.linkedin.com/jobs/view/396937745/
